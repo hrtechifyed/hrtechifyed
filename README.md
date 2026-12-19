@@ -20,12 +20,11 @@ Technology where it helps. Human judgement where it matters.
 
 | People & HR technology | Agent systems & governance |
 |:---|:---|
-| **[HRTechify](https://hrtechifyed.github.io/HRTECHIFY/)** — People, workplace and HR technology ideas | **[ARIA](https://hrtechifyed.github.io/Shreedha-Consulting/)** — Independent, free-first agent workforce intelligence experiment |
-| **[GrowWithHR](https://growwithhr.onrender.com/)** — Explainable HR advisory prototype | **[ARIA Founder Command Centre](https://hrtechifyed.github.io/Shreedha-Consulting/founder-command-centre.html)** — Experimental governance and review workspace |
-| **[The CorporateX](https://hrtechifyed.github.io/The-Corporatex/)** — Structured workplace exit-story intelligence | **[ARIA A2A card](https://hrtechifyed.github.io/Shreedha-Consulting/.well-known/agent-card.json)** — Public discovery metadata; task access is protected |
+| **[HRTechify](https://hrtechifyed.github.io/HRTECHIFY/)** — People and workplace technology | **[ARIA](https://hrtechifyed.github.io/Shreedha-Consulting/)** — Experimental agent workforce intelligence, governance and A2A discovery. [Source](https://github.com/hrtechifyed/Shreedha-Consulting) |
+| **[GrowWithHR](https://growwithhr.onrender.com/)** — Explainable HR advisory prototype | **Submolt / Moltbook community exploration** — A place to discuss agent coordination, governance and collaboration; participation and integrations are not represented as autonomous or verified. |
+| **[The CorporateX](https://hrtechifyed.github.io/The-Corporatex/)** — Structured workplace exit-story intelligence | **[HeartHR](https://www.moltbook.com/u/hearthr)** — Human-centred agent participation experiment |
 
-<sub>ARIA belongs to a separate Shreedha Consulting experiment. Public agent discovery does not imply open task execution or autonomous external outreach.</sub>
-
+<sub>ARIA is a separate Shreedha Consulting experiment. Its task execution is protected; the public A2A card is for discovery. Community activity and external-agent interactions should be independently verified.</sub>
 
 <div align="center">
 
