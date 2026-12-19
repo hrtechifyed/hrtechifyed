@@ -1,39 +1,31 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,24,25,6,11&height=180&section=header&text=HRTechify&fontSize=56&fontColor=fff&fontAlignY=35&desc=People%20%E2%80%A2%20Technology%20%E2%80%A2%20Growth&descAlignY=58&descSize=20&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,24,25,6,11&height=175&section=header&text=HRTechify&fontSize=54&fontColor=fff&fontAlignY=34&desc=People%20%E2%80%A2%20Technology%20%E2%80%A2%20Growth&descAlignY=57&descSize=19&animation=fadeIn" />
 
-<strong>HRTechify</strong>
+### People • Technology • Growth
 
-<br><br>
+**Exploring practical HR technology, people systems and responsible AI.**
 
-<strong>An HR company building practical people, workplace and HR technology solutions</strong>
+Technology where it helps. Human judgement where it matters.
 
-<br><br>
-
-<strong>Technology where it helps. Human judgement where it matters.</strong>
-
-<br><br>
-
-<a href="https://hrtechifyed.github.io/HRTECHIFY/">
-  <img width="700" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1200&color=F59E0B&center=true&vCenter=true&width=700&lines=HR+first.+Technology+enabled.+Human+centred.;Talent+%E2%80%A2+Leadership+%E2%80%A2+People+Systems+%E2%80%A2+HR+Technology;Building+around+real+people+and+workplace+problems;People+%E2%80%A2+Technology+%E2%80%A2+Growth" alt="HRTechify typing animation" />
-</a>
-
-[![Website](https://img.shields.io/badge/Website-HRTechify-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hrtechifyed.github.io/HRTECHIFY/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-HRTechify-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/hrtechifyed)
-[![Founder](https://img.shields.io/badge/Founder-Anurag_Sinha-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anuragsinha1009/)
-[![YouTube](https://img.shields.io/badge/YouTube-HRTechify-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@HRTechify)
-[![Instagram](https://img.shields.io/badge/Instagram-hrtechify-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hrtechify/)
-
-<br>
-
-![HR First](https://img.shields.io/badge/HR-First-8B0000?style=flat-square)
-![Human Centred](https://img.shields.io/badge/Human-Centred-0F766E?style=flat-square)
-![Founder Led](https://img.shields.io/badge/Founder--Led-HR_Company-7C3AED?style=flat-square)
-![Build Philosophy](https://img.shields.io/badge/Build-Test_%E2%80%A2_Learn_%E2%80%A2_Improve-B45309?style=flat-square)
+[![Explore HRTechify](https://img.shields.io/badge/Explore-HRTechify-F59E0B?style=for-the-badge&logo=githubpages&logoColor=white)](https://hrtechifyed.github.io/HRTECHIFY/)
+[![Explore ARIA](https://img.shields.io/badge/Explore-ARIA_Agent_Governance-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://hrtechifyed.github.io/Shreedha-Consulting/)
+[![Connect](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/hrtechifyed)
 
 </div>
 
 ---
+
+### Explore the work
+
+| People & HR technology | Agent systems & governance |
+|:---|:---|
+| **[HRTechify](https://hrtechifyed.github.io/HRTECHIFY/)** — People, workplace and HR technology ideas | **[ARIA](https://hrtechifyed.github.io/Shreedha-Consulting/)** — Independent, free-first agent workforce intelligence experiment |
+| **[GrowWithHR](https://growwithhr.onrender.com/)** — Explainable HR advisory prototype | **[ARIA Founder Command Centre](https://hrtechifyed.github.io/Shreedha-Consulting/founder-command-centre.html)** — Experimental governance and review workspace |
+| **[The CorporateX](https://hrtechifyed.github.io/The-Corporatex/)** — Structured workplace exit-story intelligence | **[ARIA A2A card](https://hrtechifyed.github.io/Shreedha-Consulting/.well-known/agent-card.json)** — Public discovery metadata; task access is protected |
+
+<sub>ARIA belongs to a separate Shreedha Consulting experiment. Public agent discovery does not imply open task execution or autonomous external outreach.</sub>
+
 
 <div align="center">
 
@@ -84,29 +76,6 @@ I am still learning. I use technology to extend what I can create rather than pr
 <strong>This is where I turn HR thinking into something people can see, use, question and improve.</strong>
 
 </div>
-
----
-
-<a id="github-stats"></a>
-<strong>GITHUB STATS</strong>
-
-<br><br>
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=hrtechifyed&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="700" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com/?user=hrtechifyed&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" width="700" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hrtechifyed&theme=tokyo-night&hide_border=true" width="700" />
-
-</div>
-
-> **This GitHub is my TechHR lab:** I make HR ideas tangible through prototypes, tests and working products — not to position myself as a software engineer.
 
 ---
 
@@ -279,6 +248,29 @@ More human-centred agent behaviours
 Explicit human judgement in high-stakes use cases
 
 > **My direction: build less randomly → strengthen what matters → learn from real use.**
+
+---
+
+<a id="github-stats"></a>
+<strong>GITHUB STATS</strong>
+
+<br><br>
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=hrtechifyed&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="700" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com/?user=hrtechifyed&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" width="700" />
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hrtechifyed&theme=tokyo-night&hide_border=true" width="700" />
+
+</div>
+
+> **This GitHub is my TechHR lab:** I make HR ideas tangible through prototypes, tests and working products — not to position myself as a software engineer.
 
 ---
 
