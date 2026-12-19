@@ -163,6 +163,15 @@ Structured stories preserve the context behind why people leave — not just the
 
 ![Updated](https://img.shields.io/github/last-commit/hrtechifyed/The-Corporatex?style=flat-square&label=Updated)
 
+**ARIA — Agent Resources Intelligence Architecture**  
+**Independent agent-workforce governance experiment (Shreedha Consulting)**
+
+Exploring how AI agents can be assessed and governed as a workforce: role clarity, operational health, performance evidence, collaboration and human oversight. Includes a public A2A agent card, synthetic advisory workflows and an experimental Founder Command Centre. Task execution is access-controlled; autonomous external-agent outreach is **not** live.
+
+[**Explore ARIA**](https://hrtechifyed.github.io/Shreedha-Consulting/) · [**Founder Command Centre**](https://hrtechifyed.github.io/Shreedha-Consulting/founder-command-centre.html) · [**Source**](https://github.com/hrtechifyed/Shreedha-Consulting) · [**A2A agent card**](https://hrtechifyed.github.io/Shreedha-Consulting/.well-known/agent-card.json)
+
+> ARIA is a separate experimental Shreedha Consulting project, not a commercial HRTechify product. Public discovery does not imply open task execution or autonomous marketplace participation.
+
 **Podcast Studio**  
 **Supporting technology experiment**
 
@@ -189,6 +198,9 @@ Explainable HR & compliance intelligence
 
 **LIVE — [The CorporateX](https://github.com/hrtechifyed/The-Corporatex)**  
 Structured workplace exit stories
+
+**EXPERIMENTAL AGENT — [ARIA](https://github.com/hrtechifyed/Shreedha-Consulting)**  
+Agent workforce intelligence, governance and A2A discovery (separate Shreedha Consulting experiment)
 
 **LIVE AGENT — [HeartHR](https://www.moltbook.com/u/hearthr)**  
 Human enrichment & responsible participation
