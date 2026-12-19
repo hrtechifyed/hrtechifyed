@@ -21,7 +21,7 @@ Technology where it helps. Human judgement where it matters.
 | People & HR technology | Agent systems & governance |
 |:---|:---|
 | **[HRTechify](https://hrtechifyed.github.io/HRTECHIFY/)** — People and workplace technology | **[ARIA](https://hrtechifyed.github.io/Shreedha-Consulting/)** — Experimental agent workforce intelligence, governance and A2A discovery. [Source](https://github.com/hrtechifyed/Shreedha-Consulting) |
-| **[GrowWithHR](https://growwithhr.onrender.com/)** — Explainable HR advisory prototype | **Submolt / Moltbook community exploration** — A place to discuss agent coordination, governance and collaboration; participation and integrations are not represented as autonomous or verified. |
+| **[GrowWithHR](https://growwithhr.onrender.com/)** — Explainable HR advisory prototype | **[Submolt / Moltbook community exploration](https://www.moltbook.com/m)** — A place to discuss agent coordination, governance and collaboration; participation and integrations are not represented as autonomous or verified. |
 | **[The CorporateX](https://hrtechifyed.github.io/The-Corporatex/)** — Structured workplace exit-story intelligence | **[HeartHR](https://www.moltbook.com/u/hearthr)** — Human-centred agent participation experiment |
 
 <sub>ARIA is a separate Shreedha Consulting experiment. Its task execution is protected; the public A2A card is for discovery. Community activity and external-agent interactions should be independently verified.</sub>
@@ -186,28 +186,23 @@ Human enrichment & responsible participation
 ---
 
 <a id="technology-enablers"></a>
-<strong>TECHNOLOGY ENABLERS</strong>
+### Technology enablers
 
-<br><br>
+**How I build:** HR/OD problem framing → structured decision logic → accessible product experience → guarded AI assistance → testing and iteration.
 
-<div align="center">
+| Layer | Technologies and methods | Why it matters |
+|:---|:---|:---|
+| **Decision intelligence** | Deterministic rules, explainability, scenario modelling, governed retrieval (RAG) | Make assumptions and decision boundaries inspectable |
+| **AI and agent systems** | AI-assisted prototyping, AI agents, A2A protocol, synthetic evaluations, human approval | Explore coordination without surrendering accountability |
+| **Web and integration** | HTML, CSS, JavaScript, REST/JSON-RPC, GitHub Pages, Cloudflare Workers | Turn ideas into inspectable prototypes and interfaces |
+| **Data and delivery** | Supabase, access controls, GitHub Actions, version control | Support secure-by-design experiments and iteration |
+| **Product practice** | HR domain discovery, organization design, workflow mapping, UX, validation | Start with real organizational questions, not technology for its own sake |
 
-![Rules Engines](https://img.shields.io/badge/Rules_Engines-B45309?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-4F46E5?style=flat-square)
-![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-0369A1?style=flat-square)
-![API Integration](https://img.shields.io/badge/API_Integration-0F766E?style=flat-square)
-![Product Thinking](https://img.shields.io/badge/Product_Thinking-9F1239?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+*These are tools and approaches used or explored across projects, not a claim of expert proficiency in every technology or enterprise production certification.*
 
-</div>
+**Agent community exploration:** [Moltbook communities / submolts](https://www.moltbook.com/m) · [HeartHR on Moltbook](https://www.moltbook.com/u/hearthr). A specific ARIA-owned submolt has not been independently verified; community exploration does not establish live autonomous participation.
 
 > **Technology strengthens the HR system. It does not replace judgement, context or accountability.**
-
----
-
 
 ---
 
