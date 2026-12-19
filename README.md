@@ -32,7 +32,7 @@ Technology where it helps. Human judgement where it matters.
 
 <br><br>
 
-[About](#about-hrtechify) · [Why I Build](#why-i-build) · [Products](#featured-products) · [TechHR Lab](#the-techhr-lab) · [Founder](#founder) · [Connect](#connect)
+[About](#about-hrtechify) · [Why I Build](#why-i-build) · [Products](#featured-products) · [TechHR Lab](#the-techhr-lab) · [Collaborate](#collaborate) · [Founder](#founder) · [Connect](#connect)
 
 </div>
 
@@ -207,6 +207,19 @@ Human enrichment & responsible participation
 > **Technology strengthens the HR system. It does not replace judgement, context or accountability.**
 
 ---
+
+
+---
+
+<a id="collaborate"></a>
+### Collaborate on practical HRTech and agent governance
+
+I'm an HR practitioner experimenting at the intersection of **People, Technology and AI**. I welcome thoughtful co-development with engineers, product builders, researchers and HR professionals — especially around two concrete problems:
+
+- **[GrowWithHR](https://github.com/hrtechifyed/GrowwithHR-Version2)** — test explainable organization design and HR decision-support workflows with *fictional or consented, non-sensitive* scenarios; improve usability, traceability and validation.
+- **[ARIA](https://github.com/hrtechifyed/Shreedha-Consulting)** — explore AI-agent roles, operational health, governance evidence, safe A2A interoperability and human approval boundaries. No credentials or private production data are needed to collaborate.
+
+**How to start:** Read the [GrowWithHR case study](https://github.com/hrtechifyed/hrtechifyed/blob/main/CASE-STUDY-GROWWITHHR.md) or [ARIA case study](https://github.com/hrtechifyed/hrtechifyed/blob/main/CASE-STUDY-ARIA.md), then [connect on LinkedIn](https://www.linkedin.com/in/anuragsinha1009/) with the problem you want to explore, or open a discussion/issue in the relevant repository if enabled. No commercial partnership or response time is implied.
 
 <a id="founder"></a>
 <strong>FOUNDER</strong>
